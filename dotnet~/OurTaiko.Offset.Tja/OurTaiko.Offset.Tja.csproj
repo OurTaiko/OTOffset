@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Runtime/Tja: note times from TJAParser's charts. TJAParser is the sibling checkout. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <RootNamespace>OurTaiko.Offset</RootNamespace>
+    <AssemblyName>OurTaiko.Offset.Tja</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Runtime/Tja/*.cs" LinkBase="Runtime/Tja" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../OurTaiko.Offset/OurTaiko.Offset.csproj" />
+    <ProjectReference Include="../../../TJAParser/dotnet~/OurTaiko.TjaParser/OurTaiko.TjaParser.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+{
+  "name": "org.ourtaiko.otoffset",
+  "version": "0.1.0",
+  "displayName": "OurTaiko OTOffset",
+  "description": "Measures how far a TJA chart's OFFSET is from its audio, from the chart's own notes and the onsets of the track.",
+  "unity": "6000.0",
+  "license": "GPL-3.0-only",
+  "author": { "name": "OurTaiko", "url": "https://github.com/OurTaiko" },
+  "keywords": ["taiko", "tja", "offset", "audio"]
+}

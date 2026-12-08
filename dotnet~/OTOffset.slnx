@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OurTaiko.Offset/OurTaiko.Offset.csproj" />
+  <Project Path="OurTaiko.Offset.Tja/OurTaiko.Offset.Tja.csproj" />
+  <Project Path="OurTaiko.Offset.Tests/OurTaiko.Offset.Tests.csproj" />
+  <Project Path="otoffset/otoffset.csproj" />
+</Solution>
